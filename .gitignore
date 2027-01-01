@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.local
+
+# Collected data and trained models stay on the laptop
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Web
+node_modules/
+dist/
+
+# Personal Claude Code settings
+CLAUDE.local.md
+.claude/settings.local.json
