@@ -1,0 +1,14 @@
+[project]
+name = "pr-merge-predictor"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.29.0",
+    "python-dotenv>=1.2.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]

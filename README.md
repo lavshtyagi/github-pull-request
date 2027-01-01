@@ -14,22 +14,22 @@ Paste a link to a GitHub pull request and see how likely it is to be merged, and
 
 ## Layout
 
-| Folder | What goes in it |
-|---|---|
-| `collector/` | Downloads pull requests from GitHub |
-| `notebooks/` | Exploring the data |
-| `ml/` | Turning pull requests into numbers, training and testing the model |
-| `backend/` | The API |
-| `agent/` | Finds similar pull requests and writes the explanation |
-| `frontend/` | The web page |
-| `tests/` | Automatic tests |
-| `data/`, `models/` | Collected data and trained models (not uploaded) |
+| Folder             | What goes in it                                                    |
+| ------------------ | ------------------------------------------------------------------ |
+| `collector/`       | Downloads pull requests from GitHub                                |
+| `notebooks/`       | Exploring the data                                                 |
+| `ml/`              | Turning pull requests into numbers, training and testing the model |
+| `backend/`         | The API                                                            |
+| `agent/`           | Finds similar pull requests and writes the explanation             |
+| `frontend/`        | The web page                                                       |
+| `tests/`           | Automatic tests                                                    |
+| `data/`, `models/` | Collected data and trained models (not uploaded)                   |
 
 ## Steps
 
 **Proof of concept, on a laptop**
 
-- [ ] 0. Set up Python and the tools
+- [x] 0. Set up Python and the tools
 - [ ] 1. Pull one pull request from a link
 - [ ] 2. Collect many pull requests
 - [ ] 3. Explore the data
